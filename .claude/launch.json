@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "pixel-portfolio",
+      "runtimeExecutable": "node",
+      "runtimeArgs": ["C:/Users/na9bx/AppData/Local/Temp/claude/s/144889820403/scratchpad/serve.js", ".", "5173"],
+      "port": 5173
+    }
+  ]
+}

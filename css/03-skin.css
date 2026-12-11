@@ -1,0 +1,260 @@
+/* ============================================================
+   STAGE 3 / 4 — SKIN
+   Colors, chunky borders, hard pixel shadows, buttons.
+   ============================================================ */
+::selection { background: var(--pink); color: #fff; }
+
+body {
+  background-color: var(--bg);
+  background-image:
+    linear-gradient(rgba(23, 20, 31, 0.055) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(23, 20, 31, 0.055) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+:focus-visible { outline: 3px solid var(--pink); outline-offset: 3px; }
+
+/* ---------- header: dark pixel bar ---------- */
+.header-bar {
+  background: var(--ink);
+  color: #fff;
+  clip-path: polygon(0 6px, 6px 6px, 6px 0, calc(100% - 6px) 0, calc(100% - 6px) 6px, 100% 6px,
+                     100% calc(100% - 6px), calc(100% - 6px) calc(100% - 6px), calc(100% - 6px) 100%,
+                     6px 100%, 6px calc(100% - 6px), 0 calc(100% - 6px));
+}
+.logo { color: #fff; font-weight: 700; }
+.logo::before { content: "■ "; color: var(--pink); }
+.nav a { color: #cfcbe0; font-size: 1.35rem; }
+.nav a:hover { color: var(--yellow); }
+.nav-cta {
+  background: var(--pink);
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 16px;
+  font-size: 1.35rem;
+}
+.nav-cta:hover { background: var(--yellow); color: var(--ink); }
+
+/* ---------- chips ---------- */
+.chip { border: 3px solid var(--ink); background: var(--paper); }
+.chip-green { background: var(--green); color: #fff; }
+.chip-green::before { content: "■ "; color: var(--ink); }
+
+/* ---------- hero ---------- */
+.hero-big { color: var(--blue); }
+.hero-sub { color: var(--ink); }
+.hero-tag { text-transform: uppercase; letter-spacing: 0.12em; font-size: 1.5rem; }
+.note { color: var(--pink); text-transform: uppercase; font-size: 1.3rem; }
+.note span { color: var(--pink-d); }
+.hero-intro { color: var(--blue); }
+.stat-label { text-transform: uppercase; font-size: 0.82rem; font-weight: 500; letter-spacing: 0.04em; }
+
+/* ---------- buttons ---------- */
+.btn, .replay {
+  border: 3px solid var(--ink);
+  background: var(--paper);
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem;
+  box-shadow: 5px 5px 0 var(--ink);
+  cursor: pointer;
+  transition: transform 0.12s steps(2), box-shadow 0.12s steps(2), background-color 0.12s steps(2);
+}
+.btn:hover, .replay:hover { transform: translate(-2px, -2px); box-shadow: 7px 7px 0 var(--ink); }
+.btn:active, .replay:active { transform: translate(5px, 5px); box-shadow: 0 0 0 var(--ink); }
+.btn-pink { background: var(--pink); color: #fff; }
+.btn-pink::after { content: " ▸"; }
+.btn-ghost:hover { background: var(--yellow); }
+
+/* ---------- ticker ---------- */
+.ticker {
+  background: var(--ink);
+  color: var(--bg);
+  border-block: 4px solid var(--ink);
+  font-size: 1.15rem;
+}
+.ticker-track { color: #fff; }
+
+/* ---------- dividers ---------- */
+hr {
+  height: 4px;
+  background: repeating-linear-gradient(90deg, var(--ink) 0 8px, transparent 8px 16px);
+  width: calc(100% - clamp(32px, 8vw, 96px));
+}
+
+/* ---------- headings ---------- */
+section > h2 small { color: var(--pink); font-size: 1.6rem; }
+
+/* ---------- about ---------- */
+.player-card {
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  box-shadow: 10px 10px 0 var(--blue);
+}
+.avatar {
+  background:
+    linear-gradient(var(--sky) 0 70%, #bfe3c9 70% 100%);
+  border: 4px solid var(--ink);
+}
+.player-stats > div { border-bottom: 3px dashed rgba(23, 20, 31, 0.18); }
+.player-stats > div:last-child { border-bottom: 0; }
+.player-stats dt { color: var(--ink-2); text-transform: uppercase; }
+.player-stats dd { font-family: var(--f-pixel); font-size: 0.9rem; }
+.about-text .lead { color: var(--blue); font-weight: 500; }
+.about-text .lead .hi { color: var(--pink); }
+
+/* ---------- skills ---------- */
+.skills label { text-transform: uppercase; }
+.lv { color: var(--blue); }
+.skills progress {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 28px;
+  border: 4px solid var(--ink);
+  background: var(--paper);
+  box-shadow: 4px 4px 0 var(--ink);
+  color: var(--blue);
+}
+.skills progress::-webkit-progress-bar { background: var(--paper); padding: 3px; }
+.skills progress::-webkit-progress-value {
+  background: repeating-linear-gradient(90deg, currentColor 0 14px, transparent 14px 18px);
+}
+.skills progress::-moz-progress-bar {
+  background: repeating-linear-gradient(90deg, currentColor 0 14px, transparent 14px 18px);
+}
+.skills li:nth-child(2) progress { color: var(--pink); }
+.skills li:nth-child(3) progress { color: var(--green); }
+.skills li:nth-child(4) progress { color: #f29d0c; }
+.skills li:nth-child(5) progress { color: var(--ink); }
+
+.inventory li {
+  background: var(--paper);
+  border: 3px solid var(--ink);
+  box-shadow: 3px 3px 0 var(--ink);
+  font-size: 1.35rem;
+}
+.inventory li:nth-child(3n + 1) { background: var(--pink-l); }
+.inventory li:nth-child(4n + 2) { background: var(--yellow); }
+
+/* ---------- work ---------- */
+.section-lead { color: var(--ink-2); }
+.project {
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+  transition: transform 0.15s steps(3), box-shadow 0.15s steps(3);
+}
+.project:hover { transform: translate(-4px, -4px); box-shadow: 12px 12px 0 var(--pink); }
+.thumb {
+  border-bottom: 4px solid var(--ink);
+  background-color: var(--pink-l);
+  background-image:
+    linear-gradient(45deg, rgba(255, 255, 255, 0.35) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.35) 75%),
+    linear-gradient(45deg, rgba(255, 255, 255, 0.35) 25%, transparent 25%, transparent 75%, rgba(255, 255, 255, 0.35) 75%);
+  background-size: 32px 32px;
+  background-position: 0 0, 16px 16px;
+}
+.thumb[data-theme="pink"] { background-color: var(--pink); }
+.thumb[data-theme="yellow"] { background-color: var(--yellow); }
+.thumb[data-theme="blue"] { background-color: var(--blue); }
+.thumb[data-theme="ink"] { background-color: var(--ink); }
+.world { color: var(--pink); font-size: 0.75rem; }
+.project h3 { font-size: 1.25rem; }
+.project p:not(.world) { color: var(--ink-2); font-size: 0.95rem; }
+.tags li { border: 2px solid var(--ink); background: var(--bg); font-size: 1.15rem; }
+
+/* ---------- journey ---------- */
+.timeline { border-left: 4px dashed var(--ink); }
+.timeline li::before {
+  content: "";
+  position: absolute;
+  left: -14px;
+  top: 26px;
+  width: 24px;
+  height: 24px;
+  background: var(--pink);
+  border: 4px solid var(--ink);
+}
+.timeline li:first-child::before { background: var(--yellow); }
+.timeline time { color: var(--blue); font-size: 1.4rem; }
+.timeline p { color: var(--ink-2); }
+
+/* ---------- contact ---------- */
+.contact {
+  background: var(--blue);
+  color: #fff;
+  border: 4px solid var(--ink);
+  box-shadow: 12px 12px 0 var(--ink);
+  max-width: min(1200px, calc(100% - clamp(32px, 8vw, 96px)));
+  margin-block: clamp(64px, 9vw, 120px);
+}
+.contact > h2 { color: #fff; text-shadow: 4px 4px 0 var(--ink); }
+.contact-lead { color: #dcd8ff; }
+.contact label { color: var(--yellow); text-transform: uppercase; }
+.contact-form input, .contact-form textarea {
+  background: var(--paper);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--ink);
+  border-radius: 0;
+  font-family: var(--f-mono);
+  font-size: 1.35rem;
+}
+.contact-form input:focus, .contact-form textarea:focus { outline: none; box-shadow: 5px 5px 0 var(--pink); }
+.contact-alt { color: #dcd8ff; }
+.contact-alt a, .socials a { color: var(--yellow); }
+.socials a { font-family: var(--f-pixel); font-size: 0.9rem; text-decoration: none; }
+.socials a:hover { text-decoration: underline; text-underline-offset: 4px; }
+
+/* ---------- footer ---------- */
+.site-footer { color: var(--ink-2); }
+.replay { font-family: var(--f-pixel); background: var(--yellow); }
+
+
+/* ---------- extras ---------- */
+.skills li:nth-child(6) progress { color: var(--blue-l); }
+.project a { color: var(--blue); font-weight: 700; text-underline-offset: 3px; }
+.project a:hover { color: var(--pink); }
+.project.locked h3 { color: var(--ink-2); }
+.project.locked .tags li { border-style: dashed; }
+.contact-cta { margin-top: 8px; }
+.contact-cta .btn { font-size: 1.05rem; }
+
+/* ---------- skill grid ---------- */
+.skill-grid li {
+  --c: var(--pink);
+  background: var(--paper);
+  border: 4px solid var(--ink);
+  box-shadow: 5px 5px 0 var(--c);
+}
+.skill-grid li:nth-child(4n + 2) { --c: var(--blue); }
+.skill-grid li:nth-child(4n + 3) { --c: #f29d0c; }
+.skill-grid li:nth-child(4n + 4) { --c: var(--green); }
+.skill-grid li::before {
+  content: "";
+  width: 14px;
+  height: 14px;
+  background: var(--c);
+  box-shadow: 3px 3px 0 var(--ink);
+}
+
+/* ---------- internship quest card ---------- */
+.quest-tag {
+  background: var(--yellow);
+  color: var(--ink);
+  border: 3px solid var(--ink);
+  box-shadow: 4px 4px 0 var(--ink);
+  font-family: var(--f-pixel);
+  font-size: 0.8rem;
+  rotate: -2deg;
+}
+.quest-card {
+  background: var(--paper);
+  color: var(--ink);
+  border: 4px solid var(--ink);
+  box-shadow: 8px 8px 0 var(--ink);
+}
+.quest-card > div { border-bottom: 3px dashed rgba(23, 20, 31, 0.18); }
+.quest-card > div:last-child { border-bottom: 0; }
+.quest-card dt { color: var(--pink); text-transform: uppercase; }
+.quest-card dd { font-weight: 600; }

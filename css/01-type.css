@@ -1,0 +1,61 @@
+/* ============================================================
+   STAGE 1 / 4 — TYPE + RESET
+   Fonts swap in, browser defaults get wiped. Still no layout.
+   ============================================================ */
+:root {
+  --bg: #f3f2f6;
+  --paper: #ffffff;
+  --ink: #17141f;
+  --ink-2: #4a4558;
+  --blue: #3b2cf0;
+  --blue-d: #2416b5;
+  --blue-l: #6b5dff;
+  --pink: #ff3d8b;
+  --pink-d: #c81e65;
+  --pink-l: #ffc4dc;
+  --yellow: #ffd23f;
+  --green: #1fae5b;
+  --sky: #dcecf6;
+  --red: #ef3f4f;
+
+  --f-pixel: "Silkscreen", "Courier New", monospace;
+  --f-mono: "VT323", "Courier New", monospace;
+  --f-sans: "Space Grotesk", system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+*, *::before, *::after { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  font-family: var(--f-sans);
+  font-size: 17px;
+  line-height: 1.55;
+  color: var(--ink);
+  background: var(--bg);
+}
+
+h1, h2, h3, h4, p, dl, dd, figure { margin: 0; }
+h1, h2, h3, .logo, .btn, .stat-num, .chip, .world, .ticker {
+  font-family: var(--f-pixel);
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+h2 { font-size: 2.2rem; line-height: 1.05; }
+h3 { font-size: 1.15rem; line-height: 1.2; }
+
+ul, ol { list-style: none; margin: 0; padding: 0; }
+a { color: inherit; }
+img, svg { display: block; max-width: 100%; }
+
+small, time, dt, label, .nav a, .nav-cta, .note, .lv, .tags li,
+.inventory li, .contact-alt, .site-footer, .hero-tag, .section-lead {
+  font-family: var(--f-mono);
+  font-size: 1.25rem;
+  line-height: 1.2;
+}
+
+button, input, textarea { font: inherit; color: inherit; }
+
+.skill-grid li { font-family: var(--f-pixel); font-size: 0.95rem; letter-spacing: 0.02em; }

@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>9.EXE — Narongkorn Tasu</title>
+<meta name="description" content="Portfolio of Narongkorn Tasu (Nay), a Computer Engineering student at the University of Phayao.">
+
+<!--
+  NOTE: This page intentionally ships with NO stylesheet.
+  For the first ~5 seconds you see the raw, unstyled HTML.
+  Then js/main.js "boots" the CSS in four stages:
+    css/01-type.css    fonts + reset
+    css/02-layout.css  layout + grid
+    css/03-skin.css    colors, borders, buttons
+    css/04-magic.css   pixel art, animation, interaction
+  Add ?skip to the URL to jump straight to the final look.
+-->
+
+<!-- Font files only (no visual rules) so they are ready when the CSS arrives -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Silkscreen:wght@400;700&family=VT323&family=Space+Grotesk:wght@400;500;700&display=swap">
+
+<script src="js/main.js" defer></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-bar">
+    <a class="logo" href="#top">9.exe</a>
+    <nav class="nav" aria-label="Main">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#work">Projects</a></li>
+        <li><a href="#journey">Journey</a></li>
+      </ul>
+    </nav>
+    <a class="nav-cta" href="#contact">Let's Talk</a>
+  </div>
+</header>
+
+<p class="raw-only"><marquee>~*~ Welcome to my homepage!!! ~*~ Please sign my guestbook ~*~</marquee></p>
+
+<main id="top">
+
+  <!-- ============ HERO ============ -->
+  <section class="hero" id="hero">
+    <ul class="chips">
+      <li class="chip chip-green">Computer Engineering</li>
+      <li class="chip">University of Phayao</li>
+    </ul>
+
+    <!-- data-blocks = the big block letters (A–Z only, one word per line) -->
+    <h1 class="hero-title">
+      <span class="hero-big" data-blocks="HELLO WORLD">Hello World</span>
+      <span class="hero-sub">I compile ideas into pixels</span>
+    </h1>
+
+    <p class="hero-tag">Hi, I'm Narongkorn Tasu, aka Nay.</p>
+
+    <p class="hero-actions">
+      <a class="btn btn-pink" href="#about">Press Start</a>
+      <a class="btn btn-ghost" href="#contact">Insert Coin</a>
+    </p>
+
+    <div class="hero-notes">
+      <p class="note note-left">Code is my playground.<br><span>Web · Apps · Systems</span></p>
+      <p class="note note-right">This is just level 1.<br><span>↓ Scroll to see more</span></p>
+    </div>
+
+    <p class="hero-intro">
+      I'm a third-year Computer Engineering student at the University of Phayao.
+      I like turning ideas into things that actually run, from web pages to apps
+      and small tools, one commit at a time.
+    </p>
+
+    <ul class="stats">
+      <li><b class="stat-num"><span data-count="3">3</span>rd</b> <span class="stat-label">Year in Com Eng</span></li>
+      <li><b class="stat-num"><span data-count="6">6</span>+</b> <span class="stat-label">Languages written</span></li>
+      <li><b class="stat-num"><span data-count="100">100</span>%</b> <span class="stat-label">Ready to learn</span></li>
+    </ul>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <p class="ticker-track">★ Hello World ★ HTML ★ CSS ★ JavaScript ★ Node.js ★ Python ★ C ★ Dart ★ MySQL ★ Docker ★ Git ★</p>
+  </div>
+
+  <hr>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="about" id="about">
+    <h2><small>01 /</small> Player 1</h2>
+    <div class="about-grid">
+      <div class="player-card">
+        <div class="avatar" data-sprite="player"></div>
+        <dl class="player-stats">
+          <div><dt>Name</dt><dd>Narongkorn Tasu</dd></div>
+          <div><dt>Nickname</dt><dd>Nay</dd></div>
+          <div><dt>Class</dt><dd>Com Eng Student</dd></div>
+          <div><dt>Level</dt><dd>Year 3</dd></div>
+          <div><dt>Base</dt><dd>Univ. of Phayao</dd></div>
+          <div><dt>Status</dt><dd>Leveling up</dd></div>
+        </dl>
+      </div>
+      <div class="about-text">
+        <p class="lead"><span class="hi">Hi!</span> I'm Narongkorn Tasu, but you can call me Nay. I'm a Computer Engineering student who likes building things with code.</p>
+        <p>
+          I'm in my third year at the University of Phayao, learning everything from low-level C
+          and Python to web development with HTML, CSS, JavaScript and Node.js, plus a bit of Dart.
+        </p>
+        <p>
+          Right now I'm leveling up by building my own projects and keeping them on GitHub.
+          New stages unlock soon!
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <hr>
+
+  <!-- ============ SKILLS ============ -->
+  <section class="skills-section" id="skills">
+    <h2><small>02 /</small> Skill Tree</h2>
+    <!-- Add or remove a skill by adding/removing an <li>.
+         data-icon = folder name on https://devicon.dev (e.g. react, java, mysql) -->
+    <ul class="skill-grid">
+      <li data-icon="html5">HTML</li>
+      <li data-icon="css3">CSS</li>
+      <li data-icon="javascript">JavaScript</li>
+      <li data-icon="nodejs">Node.js</li>
+      <li data-icon="python">Python</li>
+      <li data-icon="c">C</li>
+      <li data-icon="dart">Dart</li>
+      <li data-icon="mysql">MySQL</li>
+      <li data-icon="docker">Docker</li>
+      <li data-icon="vscode">VS Code</li>
+      <li data-icon="git">Git</li>
+      <li data-icon="github">GitHub</li>
+    </ul>
+  </section>
+
+  <hr>
+
+  <!-- ============ PROJECTS ============ -->
+  <section class="work" id="work">
+    <h2><small>03 /</small> Select a Stage</h2>
+    <p class="section-lead">Projects are loading… new stages unlock soon.</p>
+
+    <!--
+      To add a real project, replace a locked card with:
+      <li>
+        <article class="project">
+          <div class="thumb" data-sprite="heart" data-theme="pink"></div>   (sprites: heart, coin, cloud, star, lock · themes: pink, yellow, blue, ink)
+          <p class="world">World 1-1</p>
+          <h3>Project name</h3>
+          <p>What it is and what you did.</p>
+          <p><a href="https://..." target="_blank" rel="noopener">View project →</a></p>
+          <ul class="tags"><li>Web</li><li>JavaScript</li></ul>
+        </article>
+      </li>
+    -->
+    <ol class="projects">
+      <li>
+        <article class="project locked">
+          <div class="thumb" data-sprite="lock" data-theme="pink"></div>
+          <p class="world">World 1-1</p>
+          <h3>??? Locked</h3>
+          <p>A new project is on its way. Check back soon!</p>
+          <ul class="tags"><li>Coming soon</li></ul>
+        </article>
+      </li>
+      <li>
+        <article class="project locked">
+          <div class="thumb" data-sprite="lock" data-theme="yellow"></div>
+          <p class="world">World 1-2</p>
+          <h3>??? Locked</h3>
+          <p>Still compiling… this stage unlocks after the next commit.</p>
+          <ul class="tags"><li>Coming soon</li></ul>
+        </article>
+      </li>
+      <li>
+        <article class="project locked">
+          <div class="thumb" data-sprite="lock" data-theme="blue"></div>
+          <p class="world">World 1-3</p>
+          <h3>??? Locked</h3>
+          <p>Reserved for something cool. Stay tuned.</p>
+          <ul class="tags"><li>Coming soon</li></ul>
+        </article>
+      </li>
+      <li>
+        <article class="project">
+          <div class="thumb" data-sprite="star" data-theme="ink"></div>
+          <p class="world">World ∞</p>
+          <h3>My GitHub</h3>
+          <p>Code experiments, coursework and side projects all live here.</p>
+          <p><a href="https://github.com/nay9s" target="_blank" rel="noopener">github.com/nay9s →</a></p>
+          <ul class="tags"><li>Open source</li><li>Code</li></ul>
+        </article>
+      </li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <!-- ============ JOURNEY ============ -->
+  <section class="journey" id="journey">
+    <h2><small>04 /</small> Save Files</h2>
+    <ol class="timeline">
+      <li>
+        <time>Next</time>
+        <h3>??? · Next level loading</h3>
+        <p>The next save file is still being written.</p>
+      </li>
+      <li>
+        <time>Now</time>
+        <h3>B.Eng. Computer Engineering · University of Phayao</h3>
+        <p>Third-year student. Programming, computer systems and building real things with code.</p>
+      </li>
+    </ol>
+  </section>
+
+  <hr>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="contact" id="contact">
+    <p class="quest-tag">★ Open for internship ★</p>
+    <h2>Hire Player 1?</h2>
+    <p class="contact-lead">Looking for a DevOps internship. Ready to learn, ready to ship.</p>
+
+    <dl class="quest-card">
+      <div><dt>Quest</dt><dd>DevOps Intern</dd></div>
+      <div><dt>Player</dt><dd>Narongkorn Tasu (Nay)</dd></div>
+      <div><dt>Education</dt><dd>B.Eng. Computer Engineering · Year 3</dd></div>
+      <div><dt>Stack</dt><dd>Docker · Git · Python · Node.js · MySQL · JavaScript · C</dd></div>
+    </dl>
+
+    <p class="contact-cta">
+      <a class="btn btn-pink" href="https://github.com/nay9s" target="_blank" rel="noopener">See my code on GitHub</a>
+    </p>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <p class="raw-only">
+    <i>This page is best viewed in Netscape Navigator 4.0 at 800×600.</i><br>
+    You are visitor #<b>000042</b>. Last updated: 12/12/2026.
+  </p>
+  <p>© 2026 Narongkorn Tasu.</p>
+  <p><button type="button" id="replay" class="replay">↻ Replay the intro</button></p>
+</footer>
+
+</body>
+</html>
