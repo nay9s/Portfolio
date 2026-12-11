@@ -183,3 +183,68 @@ section > h2 {
   .quest-card > div { flex-direction: column; gap: 2px; }
   .quest-card dd { text-align: left; }
 }
+
+/* ============================================================
+   MOBILE POLISH (≤ 600px)
+   ============================================================ */
+h1, h2, h3, .hero-tag, .contact-lead { text-wrap: balance; }
+
+@media (max-width: 600px) {
+  .site-header { padding: 10px 10px 0; }
+  .header-bar { padding: 8px 8px 8px 16px; }
+
+  section { padding: 56px 16px; }
+  section > h2 { font-size: 1.5rem; gap: 8px; margin-bottom: 24px; flex-wrap: nowrap; }
+
+  /* hero */
+  .hero { min-height: 0; padding-top: 20px; padding-bottom: 40px; }
+  .chips { gap: 8px; margin-bottom: 18px; }
+  .chip { font-size: 0.68rem; padding: 5px 10px; }
+  .hero-sub { font-size: 1.3rem; }
+  .hero-tag { margin-top: 14px; font-size: 1.15rem; }
+  .hero-actions { flex-wrap: nowrap; gap: 12px; margin-top: 22px; }
+  .hero-actions .btn { padding: 10px 14px; font-size: 0.78rem; white-space: nowrap; }
+  .hero-notes { flex-direction: column; align-items: center; gap: 12px; margin-top: 28px; text-align: center; }
+  .note-right { text-align: center; }
+  .hero-intro { font-size: 0.92rem; }
+  .stats { margin-top: 28px; text-align: center; }
+  .stats li { align-items: center; }
+
+  /* about */
+  .player-card { padding: 16px; }
+  .avatar { aspect-ratio: 16 / 10; margin-bottom: 12px; }
+  .about-text .lead { font-size: 1.2rem; }
+
+  /* skills: 3 small slots per row */
+  .skill-grid { grid-template-columns: repeat(3, 1fr); gap: 12px; }
+  .skill-grid li { padding: 12px 4px; gap: 8px; font-size: 0.62rem; }
+
+  /* projects: compact horizontal cards */
+  .section-lead { margin: -14px 0 24px; }
+  .projects { gap: 18px; }
+  .project {
+    display: grid;
+    grid-template-columns: 96px 1fr;
+    column-gap: 14px;
+    row-gap: 4px;
+    align-content: start;
+    padding: 0;
+  }
+  .project > .thumb { grid-column: 1; grid-row: 1 / span 6; aspect-ratio: auto; height: 100%; min-height: 128px; margin: 0; }
+  .project > :not(.thumb) { grid-column: 2; padding-inline: 0 14px; }
+  .project > .world { padding-top: 14px; }
+  .project > .tags { padding-bottom: 14px; padding-top: 4px; }
+  .project h3 { font-size: 1rem; }
+  .project p:not(.world) { font-size: 0.88rem; }
+
+  /* journey */
+  .timeline li { padding: 18px 0 18px 24px; }
+  .timeline h3 { font-size: 0.95rem; }
+
+  /* contact */
+  .contact { padding: 44px 16px; }
+  .contact > h2 { font-size: 1.6rem; }
+  .contact-lead { margin: -10px auto 24px; font-size: 0.95rem; }
+  .quest-card { padding: 4px 16px; margin-bottom: 26px; }
+  .contact-cta .btn { padding: 12px 16px; font-size: 0.8rem; white-space: nowrap; }
+}

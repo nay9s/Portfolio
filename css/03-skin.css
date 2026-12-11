@@ -258,3 +258,11 @@ section > h2 small { color: var(--pink); font-size: 1.6rem; }
 .quest-card > div:last-child { border-bottom: 0; }
 .quest-card dt { color: var(--pink); text-transform: uppercase; }
 .quest-card dd { font-weight: 600; }
+
+@media (max-width: 600px) {
+  .ticker { font-size: 0.95rem; }
+  .project > .thumb { border-bottom: 0; border-right: 4px solid var(--ink); background-size: 24px 24px; background-position: 0 0, 12px 12px; }
+  .project, .tier, .player-card { box-shadow: 6px 6px 0 var(--ink); }
+  .player-card { box-shadow: 6px 6px 0 var(--blue); }
+  .contact { box-shadow: 8px 8px 0 var(--ink); }
+}

@@ -193,3 +193,15 @@ a, button, label, .blocks i { cursor: var(--cursor-hand, pointer); }
 .skill-grid li:hover .skill-icon { animation: float 0.6s steps(2) infinite; }
 .quest-tag { animation: quest-pulse 1.6s steps(2) infinite; }
 @keyframes quest-pulse { 50% { rotate: 2deg; } }
+
+@media (max-width: 600px) {
+  .cloud { opacity: 0.75; }
+  .cloud-1 { left: -36px; top: 44%; }
+  .cloud-2 { right: -24px; top: 14%; }
+  .cloud-3 { display: none; }
+  .stat-heart svg { width: 64px; }
+  .skill-icon { width: 40px; height: 40px; }
+  .project > .thumb svg { width: 56%; }
+  .avatar svg { width: auto; height: 82%; }
+  .contact .spark { display: none; }
+}
