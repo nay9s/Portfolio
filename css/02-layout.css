@@ -3,7 +3,8 @@
    Things find their place: header bar, hero, grids, columns.
    ============================================================ */
 html { scroll-behavior: smooth; scroll-padding-top: 96px; }
-body { overflow-x: hidden; }
+html, body { overflow-x: clip; max-width: 100%; }
+.hero { overflow-x: clip; }
 
 .raw-only { display: none !important; }
 hr { border: 0; margin: 0 auto; height: 0; max-width: 1200px; }
