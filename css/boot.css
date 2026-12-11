@@ -55,14 +55,17 @@
   image-rendering: pixelated;
 }
 
-/* glitch hit between stages */
-.is-glitch body > :not(.boot-hud):not(#pixel-wipe) {
+/* glitch hit between stages.
+   Shifts go LEFT only and there is no skew: anything pushed past the right
+   edge widens the page, and phones (iOS Safari) then zoom out and never
+   recentre. Overflow to the left is never scrollable, so it is safe. */
+.is-glitch body > :not(.boot-hud):not(#pixel-wipe):not(.boot-flash) {
   animation: boot-glitch 0.18s steps(3) both;
 }
 @keyframes boot-glitch {
-  0%   { transform: translate(6px, 0) skewX(-4deg); filter: hue-rotate(90deg) contrast(1.6); clip-path: inset(0 0 40% 0); }
-  33%  { transform: translate(-8px, 2px); filter: invert(1); clip-path: inset(30% 0 10% 0); }
-  66%  { transform: translate(4px, -3px) skewX(3deg); filter: saturate(3); clip-path: inset(10% 0 0 0); }
+  0%   { transform: translate(-6px, 0); filter: hue-rotate(90deg) contrast(1.6); clip-path: inset(0 0 40% 0); }
+  33%  { transform: translate(-10px, 2px); filter: invert(1); clip-path: inset(30% 0 10% 0); }
+  66%  { transform: translate(-3px, -3px); filter: saturate(3); clip-path: inset(10% 0 0 0); }
   100% { transform: none; filter: none; clip-path: none; }
 }
 .boot-flash {

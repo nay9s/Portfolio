@@ -14,6 +14,7 @@
   const EMAIL = "hello@example.com";
   const ICON_CDN = "https://cdn.jsdelivr.net/gh/devicons/devicon@v2.16.0/icons";
   const ICON_RES = 20; // lower = chunkier pixels
+  const CSS_VERSION = "3"; // bump after editing CSS so phones don't keep an old cached copy
   const STAGES = [
     { href: "css/01-type.css",   name: "01-type.css   fonts" },
     { href: "css/02-layout.css", name: "02-layout.css grid" },
@@ -401,7 +402,7 @@
     return new Promise((resolve) => {
       const link = document.createElement("link");
       link.rel = "stylesheet";
-      link.href = href;
+      link.href = `${href}?v=${CSS_VERSION}`;
       link.setAttribute("data-boot", "");
       link.onload = link.onerror = () => resolve(link);
       document.head.append(link);
@@ -414,7 +415,7 @@
       const l = document.createElement("link");
       l.rel = "preload";
       l.as = "style";
-      l.href = href;
+      l.href = `${href}?v=${CSS_VERSION}`;
       document.head.append(l);
     });
     if (document.fonts && document.fonts.load) {

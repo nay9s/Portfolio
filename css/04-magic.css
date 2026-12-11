@@ -62,8 +62,9 @@ a, button, label, .blocks i { cursor: var(--cursor-hand, pointer); }
 
 /* ---------- hero: clouds ---------- */
 .cloud { position: absolute; z-index: -1; width: clamp(110px, 15vw, 210px); pointer-events: none; }
-.cloud-1 { left: -1%; top: 38%; animation: drift 9s steps(9) infinite alternate; }
-.cloud-2 { right: 0; top: 10%; width: clamp(90px, 12vw, 170px); animation: drift 11s steps(11) infinite alternate-reverse; }
+/* drift moves -18px..+22px, so keep that much room from the edges: nothing may poke outside the screen */
+.cloud-1 { left: 20px; top: 38%; animation: drift 9s steps(9) infinite alternate; }
+.cloud-2 { right: 24px; top: 10%; width: clamp(90px, 12vw, 170px); animation: drift 11s steps(11) infinite alternate-reverse; }
 .cloud-3 { left: 18%; top: 4%; width: clamp(60px, 7vw, 100px); opacity: 0.8; animation: drift 13s steps(13) infinite alternate; }
 @keyframes drift { from { translate: -18px 0; } to { translate: 22px 0; } }
 
@@ -196,8 +197,9 @@ a, button, label, .blocks i { cursor: var(--cursor-hand, pointer); }
 
 @media (max-width: 600px) {
   .cloud { opacity: 0.75; }
-  .cloud-1 { left: -36px; top: 44%; }
-  .cloud-2 { right: -24px; top: 14%; }
+  .cloud { width: 72px; }
+  .cloud-1 { left: 20px; top: 47%; }
+  .cloud-2 { right: 24px; top: 15%; }
   .cloud-3 { display: none; }
   .stat-heart svg { width: 64px; }
   .skill-icon { width: 40px; height: 40px; }
